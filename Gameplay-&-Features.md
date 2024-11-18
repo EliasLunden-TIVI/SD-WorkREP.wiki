@@ -1,8 +1,14 @@
+# Development almanac
+_Every action should create tension, affect gameplay and keep the player active and interactive during the shifts._ **- N3xu_ss**
 
+| Action | Tension | Effect on gameplay |
+|---|---|---|
+|Interating with the clerk laptop to order more products for the store. |You view is locked on the screen and the hum droans out the backround sounds. Making you vulnurable to attacks.|You need to use the functions of the laptop to progress the game. In this case ordering more products for sale.| 
+|Purchasing protective covers for the clerk booth to keep yourself safe.|The protection causes blindspots limiting visibility to the store propper. It makes you naturally cornered and unable to effectively fend of attackers.|The protective covers serve to protect to player at the cost of visibility and movement. Making it a bandaid solution.|
+|Purchasing `metal detectors` to detect potentialy dangerous customers just from the entrance|The detector detects anything metallic, hence it can cause red herrings. If someone is carrying a weapon they may not want to harm you or the store. Carrying weapons for self defense incase they need it.|While the metaldetector can be extremely useful it can cause red herrings, false positives and false negatives.|
 ## The MDAS principle
 
 _The MDAS principle is the core foundation the game is built on. The four commandments if you will._
-_Every action should create tension, affect gameplay and keep the player active and interactive during the shifts._ **- N3xu_ss**
 
 MDAS - Principle
 
